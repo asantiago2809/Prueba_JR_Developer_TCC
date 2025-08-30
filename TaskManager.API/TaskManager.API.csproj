@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!--
+    Este archivo .csproj define el proyecto Web API para la prueba técnica.
+    Se configura como un proyecto ASP.NET Core 8.0 y se habilitan características
+    modernas como la inferencia de usings y nulidad.
+
+    Paquetes incluidos:
+    - JwtBearer: para autenticación y generación de tokens JWT.
+    - EntityFrameworkCore y Oracle: para persistencia utilizando EF Core sobre Oracle DB.
+    - Swashbuckle: para auto-generación de documentación OpenAPI/Swagger.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Oracle.EntityFrameworkCore" Version="7.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+</Project>
